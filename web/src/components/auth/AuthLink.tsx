@@ -1,0 +1,10 @@
+import { Link, type LinkProps } from 'react-router'
+
+export function AuthLink(props: LinkProps) {
+  return (
+    <Link
+      {...props}
+      className="font-semibold text-ink underline decoration-ink/30 underline-offset-4 transition-colors hover:decoration-ink"
+    />
+  )
+}

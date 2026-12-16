@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+.github/
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
